@@ -1,0 +1,128 @@
+appId: com.i2e1.wiom.sales
+---
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd
+
+- tapOn: "Login with user ID"
+- tapOn: "Example: Ramesh Kumar"
+- inputText: "testpipeline1"
+
+- tapOn: "••••••••••"
+- inputText: "office"
+
+- tapOn: "Sign In"
+- tapOn:
+    id: Arrow_Forward_Icon
+
+- tapOn: |-
+    Created -   07 minutes ago 
+    New
+    1
+    saurabh fpn test, saurabh fpn test, 
+    See Details
+
+
+
+
+- tapOn:
+    point: 54%,88%
+
+- tapOn: |-
+    Today
+    28 January 2026
+
+- tapOn: Confirm the day with customer
+
+- tapOn: Okay
+
+- runScript:
+    file: confirmSlot.js
+
+- tapOn: View status
+
+- tapOn: Okay
+
+
+
+- tapOn: "Send To Team"
+
+- tapOn: |-
+    Myself
+    Today:
+    0 Installation
+    0 other
+
+
+- tapOn: "Send"
+- tapOn: Okay
+
+
+- waitForAnimationToEnd
+
+
+
+
+- tapOn:
+    point: 50%,12%
+
+
+
+- scrollUntilVisible:
+    element:
+      text: "Start work"
+- tapOn: "Start work"
+- tapOn: Start installation
+- tapOn: Yes, I have reached
+- tapOn:
+    id: takePictureButton
+- tapOn: Take customer’s Aadhaar card photo
+
+
+- tapOn: |-
+    Aadhaar : Front
+    + Take Photo
+
+- tapOn:
+    point: 43%,88%
+
+- tapOn: |-
+    Aadhaar : Back
+    + Take Photo
+
+- tapOn:
+    point: 43%,88%
+
+- tapOn: Check Customer Status
+
+- waitForAnimationToEnd
+
+
+- doubleTapOn:
+    point: 4%,76%
+
+
+
+- tapOn: Create ISP Account
+
+- tapOn: By myself, on portal
+
+- back
+- back
+- tapOn: "Example : 123456789"
+- inputText: "gx810"
+
+- waitForAnimationToEnd
+
+- tapOn: Submit
+- tapOn: PPPoE
+- tapOn: |-
+    Username
+    Enter username here
+- inputText: "gx1"
+- tapOn: |-
+    Password
+    Enter password here
+
+- inputText: "gx1"
+- tapOn: Ready the device
